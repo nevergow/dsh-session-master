@@ -1,0 +1,51 @@
+{
+  "name": "dsh-session-master",
+  "version": "0.1.0",
+  "description": "Project-scoped, cross-session coordination ledger for DeepSeek Harness: master-session lock, task/question ledgers, inbox, brief and handover.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon.svg": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "multi-agent",
+    "coordination",
+    "session",
+    "ledger",
+    "task",
+    "handoff"
+  ],
+  "engines": {
+    "dsh": ">=0.4.0-alpha.1 <0.5.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nevergow/dsh-session-master.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nevergow/dsh-session-master/issues"
+  },
+  "homepage": "https://github.com/nevergow/dsh-session-master#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

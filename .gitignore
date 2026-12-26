@@ -1,0 +1,10 @@
+# dependencies / build output
+node_modules/
+coverage/
+*.log
+
+# local session-master ledger created when a session uses this directory as its cwd
+.dsh/
+
+# OS noise
+.DS_Store

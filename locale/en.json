@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Master Ledger",
+    "description": "Project-scoped cross-session coordination: master-session lock, task and question ledgers, message inbox, brief and handover.",
+    "detail": "README.md"
+  }
+}

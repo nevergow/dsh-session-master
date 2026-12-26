@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Master 账本",
+    "description": "项目级跨会话协调：主会话锁、任务/问题账本、消息收件箱、项目简报与交接记录。",
+    "detail": "README.zh.md"
+  }
+}
